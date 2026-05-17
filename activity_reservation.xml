@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rezervasyon Paneli"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp"/>
+
+    <EditText
+        android:id="@+id/txtMusteriAd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Müşteri Adı Soyadı"
+        android:inputType="textPersonName"
+        android:minHeight="50dp"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/txtOdaTipi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Oda Tipi (Örn: Standart, Süit)"
+        android:inputType="text"
+        android:minHeight="50dp"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/txtGunSayisi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Kalınacak Gün Sayısı"
+        android:inputType="number"
+        android:minHeight="50dp"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnRezervasyonYap"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Rezervasyonu Tamamla"
+        android:textSize="18sp"/>
+
+</LinearLayout>
